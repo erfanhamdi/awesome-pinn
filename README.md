@@ -12,6 +12,7 @@
 - [NVIDIA Modulus](https://developer.nvidia.com/modulus) - Open-source, physics-informed deep learning framework by NVIDIA for building, training, and fine-tuning physics-ML models at industrial scale
 - [Computational graphs and Backpropagation](http://colah.github.io/posts/2015-08-Backprop/) - Blog post on what are computational graphs by Christoph Olah
 - [Numerical Optimization: Understanding L-BFGS](https://aria42.com/blog/2014/12/understanding-lbfgs)- Blog post on the mathematics behind the L-BFGS optimization method by Aria Haghighi
+- [VSciML](https://github.com/vlang-science/vsciml) - Scientific machine learning library for the V language with a PINN module (collocation and boundary/initial-condition losses, Adam and L-BFGS training) plus neural ODE, neural operator and SINDy modules
 ## Papers
 - [Physics Informed Deep Learning (Part I): Data-driven Solutions of Nonlinear Partial Differential Equations](https://arxiv.org/abs/1711.10561) - Introducing physics informed neural networks and their forward usage for surrogate modeling
 - [Physics Informed Deep Learning (Part II): Data-driven Discovery of Nonlinear Partial Differential Equations](https://arxiv.org/abs/1711.10566) - Introducing physics informed neural netwroks with focus on data driven discovery of differential equations
